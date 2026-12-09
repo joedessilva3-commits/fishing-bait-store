@@ -1,6 +1,75 @@
 # 🎣 JS Pesca — Pesca e Ração
 
-Tudo o que você precisa para a sua pescaria em um só lugar: **iscas vivas** (piaba a partir de R$ 12 a dúzia e isca viva R$ 25), chumbadas no quilo e chumbinhos a partir de 15,00, molinetes, kits de molinete, carretilhas, varas de carretilha, camisas de pesca (R$ 80 a R$ 100), calças, colete da Marine, colete reforçado e ração.
+Tudo o que você precisa pra pescar, num lugar só
+
+Iscas vivas, varas, molinetes, carretilhas, roupas de pesca e ração. Venha até a loja ou peça pelo WhatsApp.
+
+Destaques
+Piabas a partir de 12;00
+Iscas vivas: a partir de R$ [25,00]
+Camisas de pesca: de R$ [80] a R$ [100]
+Varas de carretilha: preço que cabe no bolso
+
+Os demais produtos você consulta pelo WhatsApp: [55 34 99103-2522]
+
+Encontre o que você procura
+
+Iscas vivas: frescas, escolhidas pra render na pescaria.
+Varas e molinetes: molinetes, carretilhas, kits e varas pra todo nível.
+Roupas e coletes: camisas, calças e coletes pra pescar com conforto e segurança.
+Ração: alimentação pros seus animais, com opções de marcas e tamanhos.
+Catálogo
+
+Nossos produtos
+
+Escolha o que quer e peça direto pelo WhatsApp. Nos itens sem preço, a gente passa o valor na hora, é só chamar.
+
+Iscas vivas ( Piabas. etc.)
+Iscas fresquinhas, boas pra tucunaré, traíra, dourado e pesca de barranco. A partir de R$ [PREÇO].
+
+Chumbadas
+Vários pesos e formatos pra rio, represa ou barranco.
+
+Chumbinhos
+Pra deixar linha e boia no ponto certo.
+
+Molinetes
+Opções pra quem está começando e pra quem já é do ramo.
+
+Kit de molinete
+Já vem pronto pra você pegar e ir pescar. Pergunte o que temos disponível.
+
+Carretilhas
+Feitas pra arremessos longos e peixes de briga.
+
+Varas de carretilha
+Boa qualidade com preço justo.
+
+Camisas de pesca
+Leves, de manga longa e com proteção contra o sol. De R$ [80] a R$ [100].
+
+Calças de pesca
+Confortáveis pra barranco, barco ou trilha.
+
+Coletes
+Tem o colete salva-vidas pra pesca embarcada e o reforçado, mais resistente pro uso pesado.
+
+Ração
+Pro seu cachorro, gato e outros bichinhos. Consulte marcas e tamanhos.
+
+Venha nos visitar
+
+Passe na loja pra escolher suas iscas e equipamentos com calma, ou mande mensagem que a gente separa seu pedido.
+
+Endereço: [RUA, NÚMERO, BAIRRO, CIDADE]
+WhatsApp: [SEU NÚMERO]
+Instagram: @[SEU_INSTAGRAM]
+Horário: [SEG A SEXTA 6;30H ÀS 19;30H, SAB 6;00 A 19;30 DOM 6;30 AS 12;30]
+
+[Js pesca] · Pesca e Ração
+[Avenida Marciano Pires · Rua Santo Antônio, nº 76] · WhatsApp [+55 34 99103-2522]
+© 2026 [Js pesca]
+Tudo o que você precisa para a sua pescaria em um só lugar.
 
 📍 **Endereço:** Avenida Marciano Pires · Rua Santo Antônio, nº 76  
 📱 **Contato / WhatsApp:** +55 34 99103-2522
