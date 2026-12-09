@@ -1,3 +1,4 @@
+<img width="365" height="547" alt="images (2)" src="https://github.com/user-attachments/assets/8b4a7298-4620-4555-ac55-443fc1252190" />
 # 🎣 JS Pesca — Pesca e Ração
 
 Tudo o que você precisa pra pescar, num lugar só
