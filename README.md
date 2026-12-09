@@ -23,19 +23,20 @@ Varas e molinetes: molinetes, carretilhas, kits e varas pra todo nível.
 Roupas e coletes: camisas, calças e coletes pra pescar com conforto e segurança.
 Ração: alimentação pros seus animais, com opções de marcas e tamanhos.
 Catálogo
+<img width="429" height="466" alt="images (6)" src="https://github.com/user-attachments/assets/779a008e-488b-47fa-8366-20a1ee241e83" />
 
 Nossos produtos
 
 Escolha o que quer e peça direto pelo WhatsApp. Nos itens sem preço, a gente passa o valor na hora, é só chamar.
 
 Iscas vivas ( Piabas. etc.)
-Iscas fresquinhas, boas pra tucunaré, traíra, dourado e pesca de barranco. A partir de R$ [PREÇO].
+Iscas fresquinhas, boas pra tucunaré, traíra, dourado e pesca de barranco. A partir de R$ [12,00].
 
 Chumbadas
 Vários pesos e formatos pra rio, represa ou barranco.
 
-Chumbinhos
-Pra deixar linha e boia no ponto certo.
+Chumbinhos a partir de 15,00
+
 
 Molinetes
 Opções pra quem está começando e pra quem já é do ramo.
@@ -64,10 +65,7 @@ Pro seu cachorro, gato e outros bichinhos. Consulte marcas e tamanhos.
 Venha nos visitar
 
 Passe na loja pra escolher suas iscas e equipamentos com calma, ou mande mensagem que a gente separa seu pedido.
-
-Endereço: [RUA, NÚMERO, BAIRRO, CIDADE]
-WhatsApp: [SEU NÚMERO]
-Instagram: @[SEU_INSTAGRAM]
+Instagram: @[js_pesca]
 Horário: [SEG A SEXTA 6;30H ÀS 19;30H, SAB 6;00 A 19;30 DOM 6;30 AS 12;30]
 
 [Js pesca] · Pesca e Ração
