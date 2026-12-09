@@ -1,4 +1,4 @@
-# 🎣 JS Pesca camping<img width="640" height="640" alt="fb0079c7-89ab-4d6f-b51f-b3aa3f33f63f" src="https://github.com/user-attachments/assets/8addf4f9-61a7-4d19-9d4a-7c902433701e" />
+# 🎣 JS Pesca camping.<img width="640" height="640" alt="fb0079c7-89ab-4d6f-b51f-b3aa3f33f63f" src="https://github.com/user-attachments/assets/8addf4f9-61a7-4d19-9d4a-7c902433701e" />
  — Pesca e Ração
 
 
