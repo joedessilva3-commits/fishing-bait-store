@@ -16,6 +16,7 @@ Camisas de pesca: de R$ [80] a R$ [100]
 Varas de carretilha: preço que cabe no bolso
 
 Os demais produtos você consulta pelo WhatsApp: [55 34 99103-2522]
+Canivete H&M More sai por 49,50 <img width="1200" height="1600" alt="WhatsApp Image 2026-11-25 at 10 57 26" src="https://github.com/user-attachments/assets/b378c9f6-f68e-434a-b864-afd7e37f89a4" />
 
 Encontre o que você procura
 
@@ -36,10 +37,14 @@ Iscas fresquinhas, boas pra tucunaré, traíra, dourado e pesca de barranco. A p
 Chumbadas
 Vários pesos e formatos pra rio, represa ou barranco.
 
+<img width="447" height="447" alt="images (7)" src="https://github.com/user-attachments/assets/ab6f79d8-1629-44df-88f1-be81edbd70a9" />
+
 Chumbinhos a partir de 15,00
 
-
+<img width="246" height="205" alt="images (8)" src="https://github.com/user-attachments/assets/b28612c1-1c1f-43c0-8403-bbccb49cdecf" />
 Molinetes
+
+
 Opções pra quem está começando e pra quem já é do ramo.
 
 Kit de molinete
